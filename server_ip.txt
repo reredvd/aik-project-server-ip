@@ -1,1 +1,1 @@
-https://35.156.6.5.sslip.io/
+35.156.6.5.sslip.io
